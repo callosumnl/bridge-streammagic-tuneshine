@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+laatste_hoes.webp
+*.zip
+.DS_Store

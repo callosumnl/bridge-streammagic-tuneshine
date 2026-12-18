@@ -1,0 +1,3 @@
+aiostreammagic>=2.13
+httpx>=0.27
+pillow>=10
