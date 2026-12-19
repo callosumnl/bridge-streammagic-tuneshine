@@ -147,15 +147,6 @@ venv/bin/python streammagic_tuneshine.py --test-image test_cover.png
 venv/bin/python streammagic_tuneshine.py --streammagic <streammagic-ip> --tuneshine <tuneshine-ip>
 ```
 
-## Or with Docker (NAS)
-
-```bash
-docker build -t streammagic-tuneshine .
-docker run -d --restart unless-stopped \
-  -e STREAMMAGIC_HOST=192.168.1.50 -e TUNESHINE_HOST=192.168.1.60 \
-  --name streammagic-tuneshine streammagic-tuneshine
-```
-
 ## Settings
 
 | Option | Environment variable | Default | Meaning |
